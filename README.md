@@ -1,0 +1,1 @@
+HELLSTAR PROJECTOR - official release downloads only.
